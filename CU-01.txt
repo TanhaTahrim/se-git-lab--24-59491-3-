@@ -1,0 +1,8 @@
+CU-01
+	As a: Customer
+
+	I want to: create an account and log in
+
+	So that: I can access the food ordering platform
+
+	Acceptance Criteria: Registration requires valid details; duplicate email/phone is rejected; successful login opens the customer dashboard.
