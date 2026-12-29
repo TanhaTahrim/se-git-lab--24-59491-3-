@@ -1,0 +1,8 @@
+CU-02
+	As a: Customer
+
+	I want to: browse available restaurants
+
+	So that: I can choose a restaurant to order from
+	
+	Acceptance Criteria: Only approved and open restaurants are displayed; restaurant name, cuisine, and delivery information are shown.
